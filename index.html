@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy New Year 2027 | Rakesh Kumar</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<div id="goldenParticles"></div>
+
+
+    <main class="container">
+
+        <p class="tagline">✦ A SPECIAL MOMENT ✦</p>
+
+        <h1>HAPPY NEW YEAR</h1>
+
+        <div class="year">2027</div>
+
+        <p class="subtitle">
+            A New Beginning, A New Journey
+        </p>
+
+        <div class="divider"></div>
+
+<div class="countdown">
+    <div>
+        <span id="days">00</span>
+        <small>Days</small>
+    </div>
+
+    <div>
+        <span id="hours">00</span>
+        <small>Hours</small>
+    </div>
+
+    <div>
+        <span id="minutes">00</span>
+        <small>Minutes</small>
+    </div>
+
+    <div>
+        <span id="seconds">00</span>
+        <small>Seconds</small>
+    </div>
+</div>
+
+        <h2 id="greeting">
+            Welcome, Friend ❤️
+        </h2>
+
+        <p class="message">
+            May this year bring happiness,
+            success, peace and endless smiles
+            into your life.
+        </p>
+
+        <input
+            type="text"
+            id="friendName"
+            placeholder="Enter your name"
+        >
+
+        <button onclick="showWish()">
+            Open Your Surprise ✨
+        </button>
+
+        <h2 id="personalWish"></h2>
+
+        <button onclick="celebrate()">
+            Celebrate 🎆
+        </button>
+
+<button id="musicBtn" onclick="toggleMusic()">
+    🎵 Play Music
+</button>
+
+<audio id="newYearMusic" loop>
+    <source src="music/newyear.mp3" type="audio/mpeg">
+</audio>
+
+
+        <button onclick="shareWhatsApp()">
+            Share on WhatsApp 💚
+        </button>
+
+        <p class="footer">
+            Made with ❤️ by Rakesh Kumar
+        </p>
+
+    </main>
+
+    <canvas id="fireworks"></canvas>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+

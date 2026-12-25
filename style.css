@@ -1,0 +1,172 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top, #29200d, #050505 65%);
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 700px;
+    margin: auto;
+    padding: 75px 15px 40px;
+}
+
+.tagline {
+    color: #d4af37;
+    letter-spacing: 5px;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #f8e7a1;
+    font-size: clamp(28px, 7vw, 55px);
+    letter-spacing: 4px;
+}
+
+.year {
+    font-size: clamp(85px, 18vw, 150px);
+    font-weight: bold;
+    color: #d4af37;
+    text-shadow: 0 0 30px #b8860b;
+}
+
+.subtitle {
+    color: #e8d8a5;
+    font-size: 19px;
+    margin: 15px 0;
+}
+
+.divider {
+    width: 120px;
+    height: 2px;
+    background: gold;
+    margin: 30px auto;
+}
+
+h2 {
+    color: gold;
+    margin: 20px 0;
+}
+
+.message {
+    line-height: 1.8;
+    color: #ddd;
+    margin: 20px 0;
+}
+
+input {
+    display: block;
+    margin: 20px auto;
+    padding: 15px;
+    width: 90%;
+    max-width: 320px;
+    border: 1px solid gold;
+    border-radius: 30px;
+    background: #17130a;
+    color: white;
+    text-align: center;
+    font-size: 16px;
+}
+
+button {
+    display: block;
+    margin: 15px auto;
+    padding: 14px 25px;
+    border: 1px solid gold;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #b8860b, #ffe9a3);
+    color: #17100a;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 20px gold;
+}
+
+#personalWish {
+    font-size: 23px;
+    line-height: 1.5;
+}
+
+.footer {
+    color: #c6a85a;
+    margin-top: 55px;
+    font-size: 13px;
+}
+
+#fireworks {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.countdown div {
+    background: #17130a;
+    border: 1px solid gold;
+    border-radius: 12px;
+    padding: 15px;
+    min-width: 75px;
+}
+
+.countdown span {
+    display: block;
+    font-size: 27px;
+    color: gold;
+}
+
+.countdown small {
+    color: white;
+}
+
+#goldenParticles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.golden-particle {
+    position: absolute;
+    top: -20px;
+    color: gold;
+    animation: falling linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes falling {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
